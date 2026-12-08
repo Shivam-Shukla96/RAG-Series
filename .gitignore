@@ -151,3 +151,6 @@ chroma-data/
 chroma/
 *.sqlite3
 *.duckdb
+
+# Private sample chat data (ignored on phase-redundant only)
+docs/sample.txt
