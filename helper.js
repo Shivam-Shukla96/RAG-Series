@@ -25,6 +25,8 @@ async function printResponse(response) {
             content += part.message.content
         }
     }
+
+    return content;
 }
 
 export { printResponse }

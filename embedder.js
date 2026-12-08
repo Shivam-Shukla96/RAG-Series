@@ -9,3 +9,12 @@ export async function embed(text) {
 
     return res.embeddings[0]; // returns the embedding vector for the input text
 }
+
+export async function embedBatch(texts) {
+    const res = await localOllama.embed({
+        model: MODEL_NAME_EMBED,
+        input: texts,
+    });
+
+    return res.embeddings;
+}
